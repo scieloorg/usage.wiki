@@ -4,3 +4,4 @@
 ***
 
 * **[Home](https://github.com/scieloorg/usage/wiki/Home)**
+* **[Convenção de nomes de logs](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions-pt-BR)**
