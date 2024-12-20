@@ -1,4 +1,4 @@
-# Log File Naming Convention
+# Log File Naming Conventions
 
 If there is only one log file per day, the naming format to be adopted is `YYYY-MM-DD_scielo.<CODE>.log.gz`, where `<CODE>` represents the collection's code. This code is typically a two-letter ISO code representing the country to which the collection belongs. For example, for the `Costa Rica` collection, a log file for the day `December 20, 2024` should be named as follows:
 
