@@ -5,4 +5,4 @@
 
 * **[Home](https://github.com/scieloorg/usage/wiki/Home)**
 * **[Log File Naming Conventions](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions)**
-* **[Expected Log File Content Format](https://github.com/scieloorg/usage/wiki/Log-File-Format)**
+* **[Expected Log File Content Format](https://github.com/scieloorg/usage/wiki/Log-Format)**
