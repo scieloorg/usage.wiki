@@ -1,0 +1,3 @@
+# ¡Bienvenido a la Wiki de Uso de SciELO!
+
+Esta guía orienta el uso de la aplicación SciELO Usage. Una característica importante del conteo de accesos es el nombre de los archivos de registro, que, para ser detectados, deben seguir la convención descrita en la sección [Convención de nombres de archivos de registro](https://github.com/scieloorg/usage/wiki/Log-File-Naming-Conventions-es). Otra información importante es el formato del contenido de los registros en sí, es decir, de las líneas que reflejan el contenido de cada acceso - esta información puede ser verificada en [Formato de registro](https://github.com/scieloorg/usage/wiki/Log-Format-es).
